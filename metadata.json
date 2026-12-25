@@ -1,0 +1,6 @@
+{
+  "name": "Vẽ Đại Chiến",
+  "description": "Vẽ đội quân, quái thú, pháp sư và địa hình ngay trên giấy rồi xem chúng đại chiến hỗn loạn trong thời gian thực.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
